@@ -1,0 +1,30 @@
+# Maven build output
+target/
+
+# Environment files and local credentials
+.env
+.env.*
+
+# Compiled Java artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE metadata and workspace files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+.factorypath
+.metadata/
+nbproject/private/
+
+# Temporary and operating-system files
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
